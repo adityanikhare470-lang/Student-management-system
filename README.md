@@ -1,2 +1,9 @@
-# Student-management-system
-Java Student Management System using Swing and MySQL
+#Student Management System
+This is a simple Java GUI project created using Swing and MySQL.
+Features:
+-Insert student data
+-Display student data
+Technologies used:
+-Java
+-Swing
+-MySQL
