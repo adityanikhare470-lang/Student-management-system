@@ -7,3 +7,5 @@ Technologies used:
 -Java
 -Swing
 -MySQL
+##Output
+![Output](output.png)
